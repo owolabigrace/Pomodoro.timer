@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.running {
+  color: green;
+}
+
+.paused {
+  color: red;
+}
+
+/* Timer Ring */
+
+.timer-container {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: 20px auto;
+}
+
+.progress-ring {
+  transform: rotate(-90deg);
+}
+
+.progress-ring-background {
+  fill: none;
+  stroke: #e0e0e0;
+  stroke-width: 10;
+}
+
+.progress-ring-circle {
+  fill: none;
+  stroke: #333;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear;
+}
+
+#timer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  margin: 0;
+}
+
+/* Settings */
+
+.settings {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.settings label {
+  display: block;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.settings input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+}
+
+.settings-note {
+  font-size: 12px;
+  color: gray;
+}
+
+/* Buttons */
+
+button {
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#saveSettingsBtn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* 📱 Mobile Responsiveness */
+
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  #timer {
+    font-size: 36px;
+  }
+
+  button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Pomodoro Timer 🍅</h1>
+
+    <h2 id="sessionType">Work Session</h2>
+
+    <div class="timer-container">
+      <svg
+        class="progress-ring"
+        width="220"
+        height="220"
+        aria-hidden="true"
+      >
+        <circle
+          class="progress-ring-background"
+          cx="110"
+          cy="110"
+          r="100"
+        ></circle>
+
+        <circle
+          class="progress-ring-circle"
+          cx="110"
+          cy="110"
+          r="100"
+        ></circle>
+      </svg>
+
+      <div id="timer">25:00</div>
+    </div>
+
+    <div class="buttons">
+      <button id="startBtn" aria-label="Start timer">
+        Start
+      </button>
+
+      <button id="pauseBtn" aria-label="Pause timer">
+        Pause
+      </button>
+
+      <button id="resetBtn" aria-label="Reset timer">
+        Reset
+      </button>
+    </div>
+
+    <p>
+      Completed Sessions:
+      <span id="sessionCount">0</span>
+    </p>
+
+    <div class="settings">
+      <p class="settings-note">
+        Changes apply immediately after saving.
+      </p>
+
+      <h3>Settings ⚙️</h3>
+
+      <label>
+        Work (minutes):
+        <input
+          type="number"
+          id="workInput"
+          min="1"
+          value="25"
+          aria-label="Work duration in minutes"
+        />
+      </label>
+
+      <label>
+        Short Break (minutes):
+        <input
+          type="number"
+          id="shortBreakInput"
+          min="1"
+          value="5"
+          aria-label="Short break duration in minutes"
+        />
+      </label>
+
+      <label>
+        Long Break (minutes):
+        <input
+          type="number"
+          id="longBreakInput"
+          min="1"
+          value="15"
+          aria-label="Long break duration in minutes"
+        />
+      </label>
+
+      <button id="saveSettingsBtn">
+        Save Settings
+      </button>
+    </div>
+  </div>
+
+  <audio id="alarm" src="alarm.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
